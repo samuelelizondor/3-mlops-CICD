@@ -448,7 +448,7 @@ Format: [Keep a Changelog](https://keepachangelog.com), versions follow [Semanti
 
 ### [3.1.0] - 2026-12-02
 
-- Package the API with W&B model artifact `samuelelizondor-mlops/opioid-risk-practice/opioid_classification_model:vX`
+- Package the API with W&B model artifact `samuelelizondor-mlops/opioid-risk-practice/opioid_classification_model:v0`
 - Baseline: calibrated logistic regression, `class_weight: null`; validation PR AUC 0.6086, passed the gate
 
 ### [3.0.1] - 2026-11-23

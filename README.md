@@ -93,7 +93,7 @@ Publish the unweighted baseline as the first release and the approved balanced e
 
 | What | Link |
 |---|---|
-| Live API (Render) | `https://<new-render-service>.onrender.com` (paste the new image-backed service URL; try it at `/docs`) |
+| Live API (Render) | `https://three-mlops-cicd-3-1-0.onrender.com` (paste the new image-backed service URL; try it at `/docs`) |
 | Experiment tracking and model registry (W&B) | https://wandb.ai/idiazl/opioid-risk-classification |
 | Data versions (DagsHub) | https://dagshub.com/phidesigner/3-mlops-CICD |
 | Business value video | TODO: video link |
@@ -445,6 +445,12 @@ Generated and ignored by Git: `models/`, `reports/`, `logs/`, `wandb/`, `artifac
 ## 12. Changelog
 
 Format: [Keep a Changelog](https://keepachangelog.com), versions follow [Semantic Versioning](https://semver.org).
+
+### [3.1.1] - 2026-12-02
+
+- Package the API with W&B model artifact `samuelelizondor-mlops/opioid-risk-practice/opioid_classification_model:v1`
+- Balanced class weights (`class_weight: "balanced"`); validation PR AUC 0.6086 → 0.6096, ROC AUC 0.8335 → 0.8446, ECE 0.0912 → 0.0834
+- Test PR AUC fell (0.5743 → 0.5502); the gains are small on one fixed split
 
 ### [3.1.0] - 2026-12-02
 

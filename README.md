@@ -446,6 +446,11 @@ Generated and ignored by Git: `models/`, `reports/`, `logs/`, `wandb/`, `artifac
 
 Format: [Keep a Changelog](https://keepachangelog.com), versions follow [Semantic Versioning](https://semver.org).
 
+### [3.1.0] - 2026-12-02
+
+- Package the API with W&B model artifact `samuelelizondor-mlops/opioid-risk-practice/opioid_classification_model:vX`
+- Baseline: calibrated logistic regression, `class_weight: null`; validation PR AUC 0.6086, passed the gate
+
 ### [3.0.1] - 2026-11-23
 
 - Package the API with W&B model artifact `idiazl/opioid-risk-classification/opioid_classification_model:v1`
